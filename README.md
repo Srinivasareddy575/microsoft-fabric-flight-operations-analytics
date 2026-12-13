@@ -342,3 +342,16 @@ The pipeline executes three activities sequentially:
 The end-to-end pipeline completed successfully.
 
 The Gold Notebook activity succeeded after a retry during the validated pipeline execution
+
+## Power BI Dashboards
+
+The Power BI report provides insights into airline delays,cancellations, airport operations, and route performance.
+
+### Airline Performance
+![Airline Performance](screenshots/Airline%20Performance.png)
+
+### Airport Performance
+![Airport Performance](screenshots/Airport%20Performance.png)
+
+### Route Performance
+![Route Performance](screenshots/Route%20Performance.png)
